@@ -44,6 +44,17 @@ Cada acompanhamento com o professor tem uma pasta própria, com todos os arquivo
 | [Guia Simples de Montagem - ParkVaga.pdf](Montagem%20do%20circuito/Guia%20Simples%20de%20Montagem%20-%20ParkVaga.pdf) | Guia de montagem em linguagem simples |
 | [Peças que faltam - ParkVaga (08-11-2026).pdf](Montagem%20do%20circuito/Pe%C3%A7as%20que%20faltam%20-%20ParkVaga%20%2808-11-2026%29.pdf) | Lista de peças que faltavam em 08/11/2026 |
 
+### [Apresentação final](Apresenta%C3%A7%C3%A3o%20final/)
+Entrega final (02/12/2026) e apresentação final (03/12/2026).
+
+| Arquivo | Conteúdo |
+|---|---|
+| [Relatório Final - ParkVaga.docx](Apresenta%C3%A7%C3%A3o%20final/Relat%C3%B3rio%20Final%20-%20ParkVaga.docx) | Relatório final (Word) |
+| [Relatório Final - ParkVaga.pdf](Apresenta%C3%A7%C3%A3o%20final/Relat%C3%B3rio%20Final%20-%20ParkVaga.pdf) | Relatório final (PDF) |
+| [Slides da apresentação final - ParkVaga.pptx](Apresenta%C3%A7%C3%A3o%20final/Slides%20da%20apresenta%C3%A7%C3%A3o%20final%20-%20ParkVaga.pptx) | Apresentação final (PowerPoint) |
+| [Slides da apresentação final - ParkVaga.pdf](Apresenta%C3%A7%C3%A3o%20final/Slides%20da%20apresenta%C3%A7%C3%A3o%20final%20-%20ParkVaga.pdf) | Apresentação final (PDF) |
+| [Gráfico de Gantt](Apresenta%C3%A7%C3%A3o%20final/Gr%C3%A1fico%20de%20Gantt/) | Cronograma final completo e as três partes do relatório |
+
 ### [Defesa do projeto](Defesa%20do%20projeto/)
 | Arquivo | Conteúdo |
 |---|---|
